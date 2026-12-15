@@ -55,7 +55,11 @@ I know people are facing war and suffering beyond words, and fighting for their 
 *If you can help me get my dreams off the ground, I would be grateful. That could mean supporting my work, sharing advice, or helping me find practical ways forward. Even a little support could help me take flight.*
 
 > **“Hard times create strong men. Strong men create good times. Good times create weak men. Weak men create hard times.”**
+
+
+
 <!--
+
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
